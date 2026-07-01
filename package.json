@@ -1,0 +1,19 @@
+{
+  "name": "data-analyst-agent",
+  "version": "1.0.0",
+  "description": "AI data analyst agent: upload CSV, ask questions, agent writes Python, executes via Pyodide, returns charts. Next.js + Cerebras.",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "openai": "^4.67.0"
+  },
+  "author": "Arjun Vashishtha",
+  "license": "MIT"
+}
